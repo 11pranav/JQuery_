@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <title>Canvas + jQuery</title>
+
+    <style>
+        body {
+            margin: 30px;
+            font-family: Arial;
+        }
+
+        canvas {
+            border: 1px solid #000;
+            display: block;
+            margin-bottom: 20px;
+        }
+    </style>
+
+    <!-- jQuery CDN -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+</head>
+
+<body>
+
+    <!-- Canvas -->
+    <canvas id="c" width="200" height="200"></canvas>
+
+    <!-- Content -->
+    <h2>Click to Toggle Paragraph</h2>
+    <p>This paragraph will show/hide when clicking the heading.</p>
+    <p>Another paragraph for testing.</p>
+
+    <script>
+        // Draw Circle
+        const ctx = document.getElementById("c").getContext("2d");
+        ctx.beginPath();
+        ctx.arc(100, 100, 60, 0, Math.PI * 2);
+        ctx.fillStyle = "skyblue";
+        ctx.fill();
+        ctx.stroke();
+
+        // jQuery Code
+        $("p").hide();
+        $("p:first").show();
+        $("h2").click(function () {
+            $(this).next().slideToggle();
+        });
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,20 @@
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<button id="btn">Submit</button>
+<ul>
+    <li>Lorem ipsum dolor sit amet.</li>
+    <li>Lorem ipsum dolor sit amet.</li>
+    <li>Lorem ipsum dolor sit amet.</li>
+    <li>Lorem ipsum dolor sit amet.</li>
+    <li>Lorem ipsum dolor sit amet.</li>
+</ul>
+<script>
+    $("#btn").click(function () {
+        $("li:eq(0)").css("background-color", "pink");
+        $("li:last").css("background-color", "light-pink");
+        $("li:odd").css("border", "solid");
+        $("li:even").css("border", "solid");
+        $("li:gt(2)").css("text-transform", "uppercase");
+
+
+    });
+</script>

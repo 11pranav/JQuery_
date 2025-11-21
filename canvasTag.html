@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Simple Circle</title>
+
+    <!-- jQuery -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+    <style>
+        canvas {
+            border: 2px solid black;
+            margin-top: 20px;
+        }
+
+        button {
+            padding: 10px 20px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Click to Draw a Circle</h2>
+    <button id="drawBtn">Draw Circle</button>
+
+    <canvas id="myCanvas" width="300" height="300"></canvas>
+
+    <script>
+        $("#drawBtn").click(function () {
+            let canvas = $("#myCanvas")[0];
+            let ctx = canvas.getContext("2d");
+
+            ctx.clearRect(0, 0, 300, 300);
+
+            ctx.beginPath();
+            ctx.arc(150, 150, 80, 0, Math.PI * 2);  // center x,y then radius
+            ctx.fillStyle = "lightblue";
+            ctx.fill();
+            ctx.stroke();
+        });
+    </script>
+
+</body>
+
+</html>

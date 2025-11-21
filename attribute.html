@@ -1,0 +1,12 @@
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<input type="checkbox" id="cb">
+<input type="password" id="pass">
+<script>
+    $("#cb").change(function () {
+        console.log($("#pass").attr("type"));
+        $("#pass").attr("type") == "password"
+            ? $("#pass").attr("type", "text")
+            : $("#pass").attr("type", "password");
+
+    });
+</script>

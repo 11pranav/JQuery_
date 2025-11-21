@@ -1,0 +1,22 @@
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<button id="btn">Submit</button>
+<p>
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis, fuga eligendi adipisci sunt incidunt vel nam optio
+    laborum debitis laudantium praesentium eum odit doloremque nihil ut qui. Animi, fugit qui!
+</p>
+<script>//jquery Effect
+    $("#btn").click(function () {
+        // $("p").css("display", "none");
+        // $("p").hide();
+        //$("p").slideUp(2000);//paragraph goes up
+        //$("p").fadeOut(2000);
+        // $("p").toggle();
+        //$("p").slideToggle();
+        // $("p").fadeToggle(2000);
+        //Animation
+        $("p").animate({
+            "margin-left": "50px", "width": "600px", "font-size": "30px"
+        }, 2000);
+    });
+
+</script>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Country</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+
+    <!----Dom Manipulation-->
+    <div class="container">
+        <button id="btn">Click</button>
+        <p style="border: solid">
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Odio qui enim at facere tempora, illo, modi quas
+            distinctio saepe, vel voluptas deserunt? Nulla, et. Alias facilis maiores delectus exercitationem fugit?
+        </p>
+    </div>
+</body>
+<script>
+    $("#btn").click(function () {
+        // $("p").empty();
+        //$("p").html("<i>Loerm</i>");
+        //$("p").text("<i>Loerm</i>");
+        $("p").append("<i> Lorem </i>");
+    });
+</script>
+
+</html>

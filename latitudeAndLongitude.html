@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Location Finder</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-light">
+
+    <div class="container text-center mt-5">
+
+        <h2 class="mb-4">Get Your Current Location</h2>
+
+        <button class="btn btn-primary btn-lg mb-4" onclick="getLocation()">Get Location</button>
+
+        <div id="result" class="p-4 bg-white shadow rounded w-50 mx-auto h5">
+            <!-- latitude and longitude will appear here -->
+        </div>
+
+    </div>
+
+    <script>
+        function getLocation() {
+            if (navigator.geolocation) {
+
+                navigator.geolocation.getCurrentPosition(function (position) {
+
+                    let lat = position.coords.latitude;
+                    let lon = position.coords.longitude;
+
+                    document.getElementById("result").innerHTML =
+                        "<b>Latitude:</b> " + lat + "<br>" +
+                        "<b>Longitude:</b> " + lon;
+
+                    console.log("Latitude:", lat);
+                    console.log("Longitude:", lon);
+                });
+
+            } else {
+                document.getElementById("result").innerHTML =
+                    "<span class='text-danger'>Geolocation is not supported by this browser.</span>";
+            }
+        }
+    </script>
+
+</body>
+
+</html>

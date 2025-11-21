@@ -1,0 +1,29 @@
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+<button id="btn">Submit</button>
+
+<ul>
+    <li>Item 1</li>
+    <li>Item 2</li>
+    <li>Item 3</li>
+    <li>First item</li>
+    <li>Second item</li>
+    <li>Third item</li>
+    <li id="apple">Apple</li>
+    <li>Mango</li>
+    <li>Banana</li>
+</ul>
+
+<script>
+    // Click on Apple
+    $("#apple").click(function () {
+        $(this).css("background-color", "red");
+        $(this).next().css("background-color", "pink");
+        $(this).prev().css("background-color", "blue");
+        $(this).nextAll().css("font-size", "20px");
+        $(this).prevAll().css("font-size", "20px");
+        $(this).siblings().css("text-align", "right");
+        $(this).parent().css("border", "solid");
+    });
+
+</script>
